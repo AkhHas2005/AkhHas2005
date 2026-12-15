@@ -307,6 +307,7 @@ def change_password(user_id):
 Would you like me to also show you how to make the **Change Password form** appear in a **modal popup** (cleaner UI), instead of inline in the table?  
 
 ## Me
+[Now Jan 6, 2026]  
 Ok so I've done that, however there's an error when deploying it to render again:  
 
 ```
@@ -602,95 +603,261 @@ If you want, I can also help you:
 Just tell me what direction you want to take this.  
 
 ## Me
-Who would be the Hiring manager for a job at unilever titled: "Industrial Placement - Research and Development (R&D)"  
+[Now Jan 14, 2026]  
+These are the logs now [Uploaded document expired]  
 
 ## Co-Pilot
-[1]: https://careers.unilever.com/uk-placements ""
-[2]: https://careers.unilever.com/category/research-development-jobs/34155/8110064/1 ""
-[3]: https://careers.unilever.com/job/united-kingdom/uflp-research-and-development-uk-2025/34155/70880030128 ""
-[4]: https://www.brightnetwork.co.uk/graduate-jobs/unilever/technology-management-industrial-placement ""
+Alright Hasan — now we’re getting somewhere.  
+Your circular import is fixed, but now Render is crashing for a different reason, and the logs tell the whole story:  
 
-The specific hiring manager for the "Industrial Placement - Research and Development (R&D)" position at Unilever isn't typically listed in public job postings. However, you can reach out to Unilever's recruitment team for more details. You can contact them via email at futurecareers.recruitment@unilever.com or by phone at +44 20 3650 2304[^1^][1].
+### 🚨 The New Error  
 
-Is there anything else you'd like to know about the application process or the role itself?
+```
+sqlite3.OperationalError: no such table: video
+[SQL: DELETE FROM video]
+```  
 
-Learn more: 
-[1. careers.unilever.com](https://careers.unilever.com/uk-placements) 
-[2. careers.unilever.com](https://careers.unilever.com/category/research-development-jobs/34155/8110064/1) 
-[3. careers.unilever.com](https://careers.unilever.com/job/united-kingdom/uflp-research-and-development-uk-2025/34155/70880030128) 
-[4. www.brightnetwork.co.uk](https://www.brightnetwork.co.uk/graduate-jobs/unilever/technology-management-industrial-placement)  
+This means:  
+
+#### `populate_videos()` is running BEFORE your database tables are created.
+
+So when it tries to run:  
+
+```Python
+Video.query.delete()
+```  
+
+SQLite says:  
+> “What table? There is no table called video yet.”  
+
+This is why your app crashes during startup.
+
+### 🧠 Why This Happens on Render  
+
+Render imports your app like this:  
+
+```Python
+gunicorn app:app
+```  
+
+That means:  
+1. `app.py` is imported
+2. Your `else:` block runs immediately
+3. That calls `populate_videos()`
+4. But your tables haven’t been created yet
+5. So `Video.query.delete()` fails → crash  
+
+Locally, this might work because your DB file already exists.  
+On Render, SQLite is **fresh every deploy**, so the tables don’t exist yet.  
+
+### ✅ The Fix: Ensure tables exist BEFORE populating videos  
+
+You need to change your startup logic so that:  
+
+#### ✔ Step 1 — Create tables  
+#### ✔ Step 2 — THEN populate videos  
+
+Right now your code does:  
+
+```Python
+populate_videos()
+init_database()
+```
+
+But it MUST be:  
+
+```Python
+init_database()
+populate_videos()
+```
+### ⭐ Corrected Startup Block (safe for Render)  
+
+In app.py, replace your current block with:  
+
+```Python
+if __name__ == '__main__':
+    with app.app_context():
+        init_database()
+        populate_videos()
+    app.run(host='localhost', port=5000, debug=True)
+ 
+else:
+    # Render deployment
+    with app.app_context():
+        init_database()
+        populate_videos()
+```  
+
+This guarantees:  
+1. Tables are created
+2. THEN videos are inserted  
+
+No more “no such table” errors.  
+
+### 🔥 Even Better: Only populate if table is empty  
+
+To avoid wiping videos every deploy, you can add:  
+
+```Python
+if Video.query.count() == 0:
+    populate_videos()
+```
+
+But that’s optional — your current approach is fine if you want a fresh DB each deploy.  
+
+### 🎯 Summary  
+
+Your new error is NOT a circular import.  
+It’s simply:  
+
+> populate_videos() is running before the database schema exists.  
+
+Fixing the order of operations solves everything.  
+
+If you want, I can help you:  
+
+1. Move this into a proper Flask CLI command
+2. Add migrations (so you never lose data again)
+3. Switch from SQLite → PostgreSQL on Render (recommended for production)  
+
+Just tell me what direction you want to take this.  
 
 ## Me
-Explain how to do this in Python?  
-```
-text
-Use the method .copy() to initialise w with the values of w0
-```
+I can't use PostgreSQL because it costs extra. How can I write a function that replicates the users that were on my database before deploying again if no users exist anymore and then call this when deploying again?  
 
 ## Co-Pilot
-[1]: https://docs.python.org/3/library/copy.html ""
-[2]: https://www.w3schools.com/python/ref_list_copy.asp ""
-[3]: https://careerkarma.com/blog/python-copy-list/ ""
-[4]: https://diveintopython.org/functions/list-methods/copy ""
-[5]: https://realpython.com/copying-python-objects/ ""
+You’ve hit the exact pain point everyone hits with SQLite on Render:  
+**the database file is ephemeral**, so every deploy wipes your users.  
 
-To initialize `w` with the values of `w0` using the `.copy()` method in Python, you can follow these steps:
+Since PostgreSQL is off the table, the only way to persist users across deploys is to **store them somewhere outside** the **SQLite file** and **restore them on startup**.  
 
-1. **Ensure `w0` is a list or dictionary**: The `.copy()` method is available for lists and dictionaries in Python.
+Let’s build a clean, safe, automatic solution.  
 
-2. **Use the `.copy()` method**: This method creates a shallow copy of the list or dictionary, meaning it copies the structure but not the nested objects.
+### ✅ The Strategy: “User Backup + Auto‑Restore”  
 
-Here's an example for both a list and a dictionary:
+You create:
 
-### For a List
-```python
-# Original list
-w0 = [1, 2, 3, 4, 5]
+1. A JSON file **(committed to your repo) that stores your “default users”**  
+2. A function that runs on deploy:
 
-# Create a copy of w0
-w = w0.copy()
+- If the `user` table is empty → restore users from JSON
+- If not empty → do nothing  
 
-# Now w is a separate list with the same values as w0
-print(w)  # Output: [1, 2, 3, 4, 5]
-```
+This gives you:  
 
-### For a Dictionary
-```python
-# Original dictionary
-w0 = {'a': 1, 'b': 2, 'c': 3}
+- No circular imports
+- No crashes
+- Users restored automatically
+- No need for PostgreSQL  
 
-# Create a copy of w0
-w = w0.copy()
+### ⭐ Step 1 — Create `default_users.json`  
 
-# Now w is a separate dictionary with the same key-value pairs as w0
-print(w)  # Output: {'a': 1, 'b': 2, 'c': 3}
-```
+Create a file in your project root:  
 
-### Important Notes
-- **Shallow Copy**: The `.copy()` method creates a shallow copy. If your list or dictionary contains other mutable objects (like other lists or dictionaries), those objects are not copied. Instead, references to the original objects are included in the new list or dictionary.
-- **Deep Copy**: If you need to copy nested objects as well, you should use the `copy.deepcopy()` method from the `copy` module.
+`default_users.json`  
 
-### Example of Deep Copy
-```python
-import copy
+```Python
+[
+    {
+        "username": "admin",
+        "email": "admin@example.com",
+        "password": "Admin123!",
+        "is_admin": true
+    },
+    {
+        "username": "hasan",
+        "email": "hasan@example.com",
+        "password": "Password123!",
+        "is_admin": false
+    }
+]
+```  
 
-# Original nested list
-w0 = [[1, 2], [3, 4]]
+Passwords will be hashed when restored.  
 
-# Create a deep copy of w0
-w = copy.deepcopy(w0)
+### ⭐ Step 2 — Create a restore function  
 
-# Now w is a completely separate list with the same nested values as w0
-print(w)  # Output: [[1, 2], [3, 4]]
-```
+Add this to a new file:  
+`restore_users.py`  
 
-Feel free to ask if you have any more questions or need further clarification!
+```Python
+import json
+from werkzeug.security import generate_password_hash
 
-Learn more: 
-[1. docs.python.org](https://docs.python.org/3/library/copy.html) 
-[2. www.w3schools.com](https://www.w3schools.com/python/ref_list_copy.asp) 
-[3. careerkarma.com](https://careerkarma.com/blog/python-copy-list/) 
-[4. diveintopython.org](https://diveintopython.org/functions/list-methods/copy) 
-[5. realpython.com](https://realpython.com/copying-python-objects/)  
+def restore_users_if_empty():
+    from app import app, db, User  # import inside function to avoid circular import
+
+    with app.app_context():
+        if User.query.count() > 0:
+            print("Users already exist — skipping restore.")
+            return
+
+        print("Restoring users from default_users.json...")
+
+        with open("default_users.json", "r") as f:
+            users = json.load(f)
+
+        for u in users:
+            user = User(
+                username=u["username"],
+                email=u["email"],
+                password_hash=generate_password_hash(u["password"]),
+                is_admin=u["is_admin"]
+            )
+            db.session.add(user)
+
+        db.session.commit()
+        print(f"Restored {len(users)} users.")
+```  
+
+### ⭐ Step 3 — Call this during deployment  
+
+In your `app.py`, update your Render startup block:  
+
+```Python
+if __name__ != '__main__':
+    # Running on Render
+    with app.app_context():
+        init_database()
+
+        from restore_users import restore_users_if_empty
+        restore_users_if_empty()
+
+        from create_videos import populate_videos
+        populate_videos()
+```  
+
+This ensures:  
+
+#### ✔ Tables created  
+#### ✔ Users restored (only if empty)  
+#### ✔ Videos populated  
+  
+### ⭐ Step 4 — Commit your JSON file to Git  
+
+Render will always have access to it.  
+
+### 🎉 Result  
+
+Every time you deploy:  
+- SQLite starts empty
+- Tables are created
+- Users restored from JSON
+- Videos populated
+- App boots normally  
+
+No more lost users.  
+No more circular imports.  
+No more crashes.  
+
+### Want to go further?  
+
+I can help you:  
+- Add a “backup users” admin button
+- Automatically export users to JSON before shutdown
+- Encrypt the JSON file
+- Store backups in GitHub or Google Drive  
+
+Just tell me what direction you want to take this.  
 
 *End of this Conversation*
