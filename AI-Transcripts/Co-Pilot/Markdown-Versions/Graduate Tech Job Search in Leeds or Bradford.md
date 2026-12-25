@@ -126,95 +126,80 @@ Hasan Akhtar
 Let me know if you’d like a shorter version for LinkedIn DMs or a version tailored to a specific company or role. I can also help you build a Notion or GitHub portfolio to showcase your AI Apps Challenge if you’re interested.  
 
 ## Me
-Who would be the Hiring manager for a job at unilever titled: "Industrial Placement - Research and Development (R&D)"  
+You also listed some Top Tech & Data Employers in Leeds/Bradford, can you give me the website links of each of those companies and other similar companies that I could contact?  
 
 ## Co-Pilot
-[1]: https://careers.unilever.com/uk-placements ""
-[2]: https://careers.unilever.com/category/research-development-jobs/34155/8110064/1 ""
-[3]: https://careers.unilever.com/job/united-kingdom/uflp-research-and-development-uk-2025/34155/70880030128 ""
-[4]: https://www.brightnetwork.co.uk/graduate-jobs/unilever/technology-management-industrial-placement ""
+[1]: www.netcompany.com ""
+[2]: www.hiscox.co.uk ""
+[3]: www.hippodigital.co.uk ""
+[4]: www.evri.com ""
+[5]: www.asda.jobs ""
+[6]: https://careers.dwp.gov.uk/ ""
+[7]: www.bjss.com ""
+[8]: www.impactiveit.com ""
+[9]: https://www.growthcapital.co.uk/company/infinity-works/ ""
+[10]: www.cognizant.com/uk/en ""
+[11]: www.and.digital/ ""
+[12]: www.tpp-uk.com/ ""
+[13]: www.transunion.co.uk/ ""
+[14]: www.skybetcareers.com/ ""
+[15]: https://digital.nhs.uk/ ""
 
-The specific hiring manager for the "Industrial Placement - Research and Development (R&D)" position at Unilever isn't typically listed in public job postings. However, you can reach out to Unilever's recruitment team for more details. You can contact them via email at futurecareers.recruitment@unilever.com or by phone at +44 20 3650 2304[^1^][1].
+**Here are direct links to the official websites of top tech and data employers in Leeds and Bradford, plus a few more companies you can explore for graduate roles in data science or software engineering.**  
 
-Is there anything else you'd like to know about the application process or the role itself?
+### 🏢 Top Tech & Data Employers in Leeds/Bradford  
 
-Learn more: 
-[1. careers.unilever.com](https://careers.unilever.com/uk-placements) 
-[2. careers.unilever.com](https://careers.unilever.com/category/research-development-jobs/34155/8110064/1) 
-[3. careers.unilever.com](https://careers.unilever.com/job/united-kingdom/uflp-research-and-development-uk-2025/34155/70880030128) 
-[4. www.brightnetwork.co.uk](https://www.brightnetwork.co.uk/graduate-jobs/unilever/technology-management-industrial-placement)  
+| Company |	Focus Areas | Website |
+| ------- | ----------- | ------- |
+| Netcompany | Software engineering, digital transformation	| www.netcompany.com | 
+| Hiscox	| Insurance, data science, machine learning	| www.hiscox.co.uk | 
+| Hippo Digital | Public sector tech, data engineering, UX | www.hippodigital.co.uk | 
+| Evri (Hermes)	| Logistics, automation, data analytics	| www.evri.com | 
+| Asda Technology	| Retail tech, data science, software engineering	| www.asda.jobs | 
+| DWP Digital	| Government tech, data science, public services	| https://careers.dwp.gov.uk/ | 
+| Impactive IT	| Tech recruitment, data science, software roles	| www.impactiveit.com | 
+| BJSS	| Software engineering, agile delivery, AI	| www.bjss.com | 
+| Infinity Works	| Cloud, data, full-stack engineering (part of Accenture)	| https://www.growthcapital.co.uk/company/infinity-works/ | 
+| Cognizant UK	| IT services, digital transformation, AI	| www.cognizant.com/uk/en |  
+  
+
+### 🔍 Other Companies Worth Exploring  
+
+| Company |	Focus Areas | Website |
+| ------- | ----------- | ------- |
+| AND Digital | Agile software delivery, product development	| https://www.and.digital/ | 
+| TPP (The Phoenix Partnership)	| Healthcare tech, software engineering	| https://www.tpp-uk.com/ | 
+| Callcredit (now TransUnion UK) | Data analytics, credit reporting | https://www.transunion.co.uk/ | 
+| Sky Betting & Gaming	| Data science, software engineering, sports tech	| https://www.skybetcareers.com/ | 
+| NHS Digital (now part of NHS England)	| Health data, public sector tech	| https://digital.nhs.uk/ | 
+
+### ✅ Next Steps  
+- **Visit their careers pages** and look for graduate, junior, or internship roles.
+- **Use LinkedIn** to find hiring managers or engineers and send a tailored message (I can help you write one).
+- **Track application deadlines** and set reminders for follow-ups.
+
+Would you like me to help you prioritize which companies to contact first based on your interests or help you build a tracker for outreach?  
 
 ## Me
-Explain how to do this in Python?  
-```
-text
-Use the method .copy() to initialise w with the values of w0
-```
+Yes can you build a tracker for me. What format would be easiest for you to make?  
 
 ## Co-Pilot
-[1]: https://docs.python.org/3/library/copy.html ""
-[2]: https://www.w3schools.com/python/ref_list_copy.asp ""
-[3]: https://careerkarma.com/blog/python-copy-list/ ""
-[4]: https://diveintopython.org/functions/list-methods/copy ""
-[5]: https://realpython.com/copying-python-objects/ ""
 
-To initialize `w` with the values of `w0` using the `.copy()` method in Python, you can follow these steps:
+**Done! I've created a downloadable Excel tracker with 15 top tech and data companies in Leeds/Bradford.**  
+It includes columns for company name, website, contact info, role of interest, application status, and notes — so you can track who you've contacted, when, and what the outcome was.  
 
-1. **Ensure `w0` is a list or dictionary**: The `.copy()` method is available for lists and dictionaries in Python.
+You can click the card above to download the file and start filling it in. [Generated Document Expired]  
 
-2. **Use the `.copy()` method**: This method creates a shallow copy of the list or dictionary, meaning it copies the structure but not the nested objects.
+### 📊 What's in the Tracker
+| Column	| Purpose | 
+| Company Name	| Pre-filled with 15 top employers in the region | 
+| Website	| Direct links to each company’s homepage or careers page | 
+| Contact Person	| Leave blank or fill in with hiring manager or recruiter names | 
+| Contact Email/LinkedIn	| Add email addresses or LinkedIn profiles for outreach | 
+| Role of Interest	| e.g., Data Science, Software Engineering, DevOps | 
+| Application Status	| Track progress: Not Contacted, Contacted, Interviewing, Rejected, etc. | 
+| Notes	| Add dates, follow-up reminders, or response summaries |   
 
-Here's an example for both a list and a dictionary:
-
-### For a List
-```python
-# Original list
-w0 = [1, 2, 3, 4, 5]
-
-# Create a copy of w0
-w = w0.copy()
-
-# Now w is a separate list with the same values as w0
-print(w)  # Output: [1, 2, 3, 4, 5]
-```
-
-### For a Dictionary
-```python
-# Original dictionary
-w0 = {'a': 1, 'b': 2, 'c': 3}
-
-# Create a copy of w0
-w = w0.copy()
-
-# Now w is a separate dictionary with the same key-value pairs as w0
-print(w)  # Output: {'a': 1, 'b': 2, 'c': 3}
-```
-
-### Important Notes
-- **Shallow Copy**: The `.copy()` method creates a shallow copy. If your list or dictionary contains other mutable objects (like other lists or dictionaries), those objects are not copied. Instead, references to the original objects are included in the new list or dictionary.
-- **Deep Copy**: If you need to copy nested objects as well, you should use the `copy.deepcopy()` method from the `copy` module.
-
-### Example of Deep Copy
-```python
-import copy
-
-# Original nested list
-w0 = [[1, 2], [3, 4]]
-
-# Create a deep copy of w0
-w = copy.deepcopy(w0)
-
-# Now w is a completely separate list with the same nested values as w0
-print(w)  # Output: [[1, 2], [3, 4]]
-```
-
-Feel free to ask if you have any more questions or need further clarification!
-
-Learn more: 
-[1. docs.python.org](https://docs.python.org/3/library/copy.html) 
-[2. www.w3schools.com](https://www.w3schools.com/python/ref_list_copy.asp) 
-[3. careerkarma.com](https://careerkarma.com/blog/python-copy-list/) 
-[4. diveintopython.org](https://diveintopython.org/functions/list-methods/copy) 
-[5. realpython.com](https://realpython.com/copying-python-objects/)  
+Would you like me to help you prioritize which companies to contact first based on your interests and experience? Or generate a few personalized outreach messages for specific companies from the list?    
 
 *End of this Conversation*
