@@ -80,7 +80,7 @@ Hasan Akhtar
 Let me know if you’d like a version tailored for a specific company or role (e.g., a data science consultancy vs. a retail tech firm), or if you want a shorter LinkedIn message version too.  
 
 ## Me
-(Now Jan 3, 2026)  
+[Now Jan 3]  
 In the email can you include that I'm still working at BCFT as an IT Automation officer completeling projects involving using Microsoft Power Automate to automate existing business workflows to a high proficiency. Also mention my other internships and my role as President of PiSoc at university (shows my extracurricular commitment and willingness to go the extra mile) as well as my personal projects such as the AI Apps Challenge 2025 which I've almost wrapped up now and been producing showcase videos on my Python tutorials channel (where I upload Basic Python tutorials, intermediate tutorials, library showcases, project showcases and more)  
 
 ## Co-Pilot
@@ -253,7 +253,7 @@ If you want, I can help you:
 Just tell me which direction you want to go.  
 
 ## Me
-[Now Jan 13 2026]  
+[Now Jan 13]  
 I've found this job taht I can apply to, what's a paragraph that I can write highlighting my specifci skills for the job (based on my CV only):  
 
 ```
@@ -636,68 +636,444 @@ I built a custom bulk‑order web app using JavaScript, HTML, and Google Apps Sc
 If you want, I can turn these into a **single combined paragraph**, a **bullet‑point list**, or a **shortened version** depending on the application format.  
 
 ## Me
-I got this error when trying to run mySQL server in xampp:2024-10-15 10:28:59 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 334962024-10-15 10:28:59 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 10:28:59 0 [Note] InnoDB: Uses event mutexes2024-10-15 10:28:59 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 10:28:59 0 [Note] InnoDB: Number of pools: 12024-10-15 10:28:59 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 10:28:59 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 10:28:59 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 10:28:59 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=3002882024-10-15 10:28:59 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 10:28:59 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 10:28:59 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 10:28:59 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 10:28:59 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 10:28:59 0 [Note] InnoDB: Waiting for purge to start2024-10-15 10:28:59 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 1702024-10-15 10:28:59 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 10:28:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 10:28:59 0 [Note] InnoDB: Buffer pool(s) load completed at 241015 10:28:592024-10-15 10:28:59 0 [Note] Server socket created on IP: '::'.2024-10-15 11:40:26 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16224Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:26 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:26 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:26 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:26 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:26 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:26 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:26 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:26 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:26 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=5755382024-10-15 11:40:26 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:26 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 11:40:26 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:26 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:26 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:26 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:27 0 [Note] InnoDB: 10.4.32 started; log sequence number 575547; transaction id 4052024-10-15 11:40:27 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:27 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:27 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:27 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:27 0 [ERROR] Aborting2024-10-15 11:40:31 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 27624Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:31 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:31 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:31 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:31 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:31 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:31 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:31 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:31 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:31 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:31 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:31 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:31 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:31 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:31 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:31 0 [Note] InnoDB: 10.4.32 started; log sequence number 575556; transaction id 4052024-10-15 11:40:31 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:31 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:31 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:31 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:31 0 [ERROR] Aborting  
+How about a LinkedIn post that I can write about looking fgor graduate jobs. I can say that I'm expected to be graduating in July 2026 with a First class honours and would be able to satrt working end of July/start of August  
 
 ## Copilot
-It looks like you're encountering an error with MySQL in XAMPP, specifically related to Aria recovery failing. This can happen due to corrupted files or incomplete recovery processes. Here are a few steps you can try to resolve this issue:
+Here’s a polished, confident LinkedIn post that positions you as proactive, skilled, and ready for opportunities — without sounding desperate or generic. It highlights your strengths, your timeline, and your unique AI/automation experience in a way that attracts hiring managers.  
 
-1. **Run XAMPP as Administrator**: Sometimes, running XAMPP with administrative privileges can resolve permission-related issues.
-2. **Restore Database Backup**: If you have a backup of your database, try restoring it.
-3. **Change MySQL Port**: Changing the MySQL port in the XAMPP configuration might help if there's a port conflict.
-4. **Check Aria Tables**: Run `aria_chk -r` on all Aria tables and delete all `aria_log` files as suggested by the error message.
+You can post this exactly as written or tweak the tone to match your style.  
 
-If these steps don't resolve the issue, you might want to check out detailed tutorials or forums for more specific guidance. Does this help, or do you need more detailed instructions on any of these steps?  
+### 🚀 Actively Seeking Graduate Roles in Data Science, AI Engineering, or Software Development (Starting July/August 2026)  
+```
+Hi everyone,
 
-### References
-[kinsta.com](https://kinsta.com/knowledgebase/xampp-mysql-shutdown-unexpectedly/)
+I’m excited to share that I’m expected to graduate from the University of Bradford in July 2026 
+with a First Class Honours in Computer Science, and I’m now beginning my search for 
+graduate opportunities starting late July / early August.
+
+Over the past few years, I’ve built a strong foundation in AI, 
+automation, software engineering, and data-driven problem solving through a mix of academic work, 
+internships, and real-world projects.
+
+🔧 What I’ve been working on:
+
+IT Automation Officer at Bradford Children & Families Trust
+Building AI-powered tools, automation workflows (Power Automate), 
+and Python-based solutions that improve efficiency across social care teams.
+
+AI Apps Challenge 2025
+Developed 12 AI-powered web apps, experimenting with LLMs, APIs, 
+and practical AI integrations — with showcase videos on my Python tutorials channel.
+
+Multiple internships
+Including a web development internship where I built custom internal 
+tools and improved user-facing systems.
+
+President of PiSoc (University Tech Society)
+Leading events, supporting students, and building a collaborative tech community on campus.
+
+🧠 Technical Skills
+
+Python • Java • JavaScript • SQL • AI/LLMs • Automation • Git • OOP 
+• Web Development • UX/UI • Machine Learning
+
+🎯 What I’m looking for
+
+Graduate roles in:
+
+AI Engineering / Machine Learning
+Data Science / Data Engineering
+Software Engineering
+Automation / Digital Transformation
+
+I’m especially interested in roles where I can apply AI in practical, 
+production environments and continue growing as an engineer.
+
+If your team is hiring — or if you know someone I should speak to — 
+I’d really appreciate any connections, advice, or opportunities.
+
+Thank you for reading, and I’m excited for the next chapter.
+
+Hasan
+```  
+
+If you want, I can also create:  
+- a shorter, punchier version
+- a more formal corporate-style version
+- a version tailored to a specific company or industry (aviation, consulting, AI startups, etc.)  
+
+Just tell me the vibe you want.  
 
 ## Me
-I got this error when trying to run mySQL server in xampp:2024-10-15 10:28:59 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 334962024-10-15 10:28:59 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 10:28:59 0 [Note] InnoDB: Uses event mutexes2024-10-15 10:28:59 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 10:28:59 0 [Note] InnoDB: Number of pools: 12024-10-15 10:28:59 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 10:28:59 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 10:28:59 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 10:28:59 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=3002882024-10-15 10:28:59 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 10:28:59 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 10:28:59 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 10:28:59 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 10:28:59 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 10:28:59 0 [Note] InnoDB: Waiting for purge to start2024-10-15 10:28:59 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 1702024-10-15 10:28:59 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 10:28:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 10:28:59 0 [Note] InnoDB: Buffer pool(s) load completed at 241015 10:28:592024-10-15 10:28:59 0 [Note] Server socket created on IP: '::'.2024-10-15 11:40:26 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16224Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:26 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:26 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:26 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:26 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:26 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:26 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:26 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:26 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:26 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=5755382024-10-15 11:40:26 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:26 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 11:40:26 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:26 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:26 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:26 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:27 0 [Note] InnoDB: 10.4.32 started; log sequence number 575547; transaction id 4052024-10-15 11:40:27 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:27 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:27 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:27 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:27 0 [ERROR] Aborting2024-10-15 11:40:31 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 27624Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:31 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:31 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:31 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:31 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:31 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:31 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:31 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:31 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:31 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:31 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:31 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:31 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:31 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:31 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:31 0 [Note] InnoDB: 10.4.32 started; log sequence number 575556; transaction id 4052024-10-15 11:40:31 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:31 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:31 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:31 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:31 0 [ERROR] Aborting  
+Can you word it a bit differently, this paragraph either sounds like I've completed my final semester and am expecting graduation now or that I didn't know I would graduate in July 2026 (if I pass all my modules in the upcoming final semester) and have now recently found out:  
+I’m excited to share that I’m expected to graduate from the University of Bradford in July 2026 with a First Class Honours in Computer Science, and I’m now beginning my search for graduate opportunities starting late July / early August.  
 
 ## Copilot
-It looks like you're encountering an error with MySQL in XAMPP, specifically related to Aria recovery failing. This can happen due to corrupted files or incomplete recovery processes. Here are a few steps you can try to resolve this issue:
+Absolutely — here are a few cleaner, more natural alternatives that avoid both of those unintended meanings. Each one makes it clear that you’re approaching your final semester and proactively starting your search.  
 
-1. **Run XAMPP as Administrator**: Sometimes, running XAMPP with administrative privileges can resolve permission-related issues.
-2. **Restore Database Backup**: If you have a backup of your database, try restoring it.
-3. **Change MySQL Port**: Changing the MySQL port in the XAMPP configuration might help if there's a port conflict.
-4. **Check Aria Tables**: Run `aria_chk -r` on all Aria tables and delete all `aria_log` files as suggested by the error message.
+### Option 1 — Simple & Professional  
 
-If these steps don't resolve the issue, you might want to check out detailed tutorials or forums for more specific guidance. Does this help, or do you need more detailed instructions on any of these steps?  
+I’m approaching the final semester of my Computer Science degree at the University of Bradford and, based on my current performance, I’m on track to graduate with First Class Honours in July 2026. With this in mind, I’m beginning my search for graduate opportunities starting in late July or early August.  
 
-### References
-[kinsta.com](https://kinsta.com/knowledgebase/xampp-mysql-shutdown-unexpectedly/)
+### Option 2 — Confident & Forward‑Looking  
+
+As I head into my final semester at the University of Bradford, I’m on track to graduate with First Class Honours in July 2026. I’m now starting to explore graduate roles beginning from late July or early August.  
+
+### Option 3 — More Personal & Engaging  
+
+With my final semester approaching and a projected First Class Honours in July 2026, I’m beginning to look for graduate opportunities that I can step into from late July or early August.  
+
+### Option 4 — Slightly More Energetic (LinkedIn‑friendly)  
+
+I’m entering the final stretch of my Computer Science degree at the University of Bradford and am on track for First Class Honours in July 2026. As I prepare for graduation, I’m now actively exploring graduate roles starting from late July or early August.  
+
+If you want, I can help you weave this into the full LinkedIn post so the whole thing flows naturally.  
 
 ## Me
-I got this error when trying to run mySQL server in xampp:2024-10-15 10:28:59 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 334962024-10-15 10:28:59 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 10:28:59 0 [Note] InnoDB: Uses event mutexes2024-10-15 10:28:59 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 10:28:59 0 [Note] InnoDB: Number of pools: 12024-10-15 10:28:59 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 10:28:59 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 10:28:59 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 10:28:59 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=3002882024-10-15 10:28:59 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 10:28:59 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 10:28:59 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 10:28:59 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 10:28:59 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 10:28:59 0 [Note] InnoDB: Waiting for purge to start2024-10-15 10:28:59 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 1702024-10-15 10:28:59 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 10:28:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 10:28:59 0 [Note] InnoDB: Buffer pool(s) load completed at 241015 10:28:592024-10-15 10:28:59 0 [Note] Server socket created on IP: '::'.2024-10-15 11:40:26 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16224Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:26 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:26 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:26 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:26 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:26 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:26 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:26 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:26 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:26 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=5755382024-10-15 11:40:26 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:26 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 11:40:26 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:26 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:26 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:26 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:27 0 [Note] InnoDB: 10.4.32 started; log sequence number 575547; transaction id 4052024-10-15 11:40:27 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:27 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:27 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:27 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:27 0 [ERROR] Aborting2024-10-15 11:40:31 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 27624Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:31 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:31 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:31 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:31 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:31 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:31 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:31 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:31 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:31 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:31 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:31 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:31 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:31 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:31 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:31 0 [Note] InnoDB: 10.4.32 started; log sequence number 575556; transaction id 4052024-10-15 11:40:31 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:31 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:31 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:31 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:31 0 [ERROR] Aborting  
+[Now Jan 21]  
+I've received this email, how can I reply based on my current CV, skills and the fact that I'm willing to commute to Sheffield for 1 day a week in office. Also make sure to mention my experience with BCFT in public-sector:  
+
+```
+Would suit analysts from a Business / Data / Software Implementation background. Please read on.....
+Hi all,
+I’m working with an established UK software business (45+ year history) 
+that’s growing its Professional Services function and has three new vacancies. 
+All roles offer a hybrid pattern with 1 day per week in the office 
+(base can be Sheffield, Warrington or Luton) and the opportunity to 
+work on customer-facing projects delivering real outcomes. 
+The roles require a base in varying skills including API, 
+SQL and Reporting (PowerBI) but will require you to client face. 
+If you have experience of working in a software company delivering 
+implementations or additional services into end users in the public sector this would be highly desirable. 
+
+Benefits include:
+- 25 days holiday
+- Pension
+- Company Shares & Bonus
+- Flexi working / hybrid - 4 days from home
+- Free parking
+- Company events
+
+Below is a short overview of each role — if you’d like the full spec or a quick call to discuss fit, just reply with the role title and I’ll share more details.
+
+1) Professional Services Consultant – Reporting & Integration
+Deliver customer reporting solutions (dashboards/MI, reporting outputs) and support decision-making with strong data visibility.
+Lead/own integrations between customer systems and the core platform (APIs/integration tools), plus troubleshooting and documentation.
+Best suited to someone with reporting/BI + integration experience and strong stakeholder skills.
+
+2) Junior Professional Services Consultant (Entry Level)
+Support implementations: requirements gathering, documentation, configuration support, testing and training materials.
+Great step into software consulting for someone analytical, organised and keen to learn; SQL exposure is a plus.
+Plenty of development and mentoring within a growing Professional Services team to suit a graduate with 1-2 years experience. 
+
+3) Professional Services Consultant – Asset Management (SME)
+Customer-facing SME role focused on Asset Management: translating business needs into configured solutions and best-practice processes.
+Lead workshops, specs, solution design/configuration, implementation support and customer training.
+Ideal for someone with strong domain knowledge in asset management and consulting/implementation experience.
+
+If any of these sound relevant, send me a quick note with (a) which role(s) interest you, (b) your current location/commute preference (Sheffield/Warrington/Luton), and (c) your CV or a short summary of your background. Alternatively, drop me an email with a good time to talk. 
+
+First stage Interviews are happening in the next week or so with final interviews looking to be booked early Feb. 
+
+Kind Regards
+Andrew Hulme - Director
+INTERFACE
+7th Floor - Yorkshire House, Greek Street, Leeds, LS1 5SX
+www.interfacerecruitment.co.uk
+```  
 
 ## Copilot
-It looks like you're encountering an error with MySQL in XAMPP, specifically related to Aria recovery failing. This can happen due to corrupted files or incomplete recovery processes. Here are a few steps you can try to resolve this issue:
+Here’s a professional and tailored reply you can send to Andrew Hulme. It highlights your relevant experience, aligns with the Junior Professional Services Consultant role, and confirms your willingness to commute to Sheffield:  
 
-1. **Run XAMPP as Administrator**: Sometimes, running XAMPP with administrative privileges can resolve permission-related issues.
-2. **Restore Database Backup**: If you have a backup of your database, try restoring it.
-3. **Change MySQL Port**: Changing the MySQL port in the XAMPP configuration might help if there's a port conflict.
-4. **Check Aria Tables**: Run `aria_chk -r` on all Aria tables and delete all `aria_log` files as suggested by the error message.
+**Subject**: Interest in Junior Professional Services Consultant Role – Hasan Akhtar  
 
-If these steps don't resolve the issue, you might want to check out detailed tutorials or forums for more specific guidance. Does this help, or do you need more detailed instructions on any of these steps?  
+```
+Hi Andrew,
 
-### References
-[kinsta.com](https://kinsta.com/knowledgebase/xampp-mysql-shutdown-unexpectedly/)
+Thank you for sharing these opportunities — 
+the Junior Professional Services Consultant (Entry Level) 
+role sounds like a great fit for my background and interests.
+
+I’m currently in my final year of a BSc Computer Science degree 
+at the University of Bradford, on track to graduate with 
+First Class Honours in July 2026. 
+I’m actively exploring graduate roles starting from late July or early August.
+
+Over the past year, I’ve worked as an IT Automation Officer 
+at Bradford Children and Families Trust, where I’ve delivered 
+real-world solutions in a public-sector environment. 
+My work has included developing AI-powered document extraction tools, 
+automating workflows using Microsoft Power Automate, 
+and collaborating with non-technical teams to improve operational efficiency. 
+This experience has strengthened my skills in SQL, APIs, testing, 
+documentation, and stakeholder communication — all of which I’m 
+keen to apply and grow further in a consulting environment.
+
+I’m based in Shipley (West Yorkshire) and would be happy to commute 
+to the Sheffield office one day per week as part of a hybrid working pattern.
+
+I’ve attached my CV for your reference and would be happy to 
+arrange a quick call to discuss the role further.
+
+Best regards,
+Hasan Akhtar
+📍 Shipley, West Yorkshire
+📞 07359 054 199
+📧 akhtarhasan2005@gmail.com
+🔗 LinkedIn Profile (https://www.linkedin.com/in/akhtar-hasan-7959b8254/)
+```  
+
+Let me know if you’d like a version tailored to the Reporting & Integration role as well — you’ve got the skills for both.  
 
 ## Me
-I got this error when trying to run mySQL server in xampp:2024-10-15 10:28:59 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 334962024-10-15 10:28:59 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 10:28:59 0 [Note] InnoDB: Uses event mutexes2024-10-15 10:28:59 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 10:28:59 0 [Note] InnoDB: Number of pools: 12024-10-15 10:28:59 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 10:28:59 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 10:28:59 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 10:28:59 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=3002882024-10-15 10:28:59 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 10:28:59 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 10:28:59 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 10:28:59 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 10:28:59 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 10:28:59 0 [Note] InnoDB: Waiting for purge to start2024-10-15 10:28:59 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 1702024-10-15 10:28:59 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 10:28:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 10:28:59 0 [Note] InnoDB: Buffer pool(s) load completed at 241015 10:28:592024-10-15 10:28:59 0 [Note] Server socket created on IP: '::'.2024-10-15 11:40:26 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16224Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:26 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:26 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:26 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:26 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:26 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:26 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:26 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:26 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:26 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=5755382024-10-15 11:40:26 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:26 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 11:40:26 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:26 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:26 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:26 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:27 0 [Note] InnoDB: 10.4.32 started; log sequence number 575547; transaction id 4052024-10-15 11:40:27 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:27 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:27 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:27 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:27 0 [ERROR] Aborting2024-10-15 11:40:31 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 27624Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:31 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:31 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:31 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:31 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:31 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:31 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:31 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:31 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:31 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:31 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:31 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:31 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:31 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:31 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:31 0 [Note] InnoDB: 10.4.32 started; log sequence number 575556; transaction id 4052024-10-15 11:40:31 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:31 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:31 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:31 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:31 0 [ERROR] Aborting  
+I'm currently applying to this job:  
+
+```
+About Us: 
+
+At Oakland, we help businesses unlock the power of their data. 
+Whether it's data strategy, governance, engineering, analytics, or AI, 
+we work with our clients to turn data into real, impactful results.
+Our team is made up of friendly, hands-on experts who love solving problems and making a difference. 
+We don’t just advise, we roll up our sleeves and get stuck in, 
+working alongside our clients every step of the way.
+
+Founded in 1986 out of our Leeds HQ, we work with a diverse range of clients 
+across all sorts of industries including Utilities, 
+Telecommunications, Media, Financial Services, Public Sector, and many more! 
+Our projects range from multi-year data transformations to specific, 
+shorter-term assignments, so you’ll have plenty of opportunities to diversify your skillset.
+
+We meet high standards for social and environmental impact, transparency, and accountability. 
+We believe businesses should be a force for good, 
+so we make sure our decisions don’t just benefit the bottom line but also 
+our people, communities, and the planet.
+
+And it’s not just us saying we’re a great place to work... 
+we were recently named a Top 5 Consultancy to work for in the UK through Best Companies! 
+We’re all about creating an environment where people can grow, do meaningful work, and enjoy the journey.
+
+In April 2025, Oakland was acquired by Softcat, 
+a leading provider of IT infrastructure services to corporate and public sectors. 
+By combining Oakland's deep expertise in data and AI consulting with 
+Softcat's extensive portfolio and market presence, 
+we can deliver unparalleled value and innovation to our clients. 
+This partnership marks a significant milestone in our journey, 
+and we’re looking forward to achieving great things together.
+
+Hybrid working policy: 
+
+We operate a hybrid working arrangement from our Head Office in Leeds, 
+designed to balance your commitments and preferences with our client’s needs. 
+Whilst we support flexible working, we expect our team members to be 
+in the office or with clients at least twice per week. 
+This balance helps us stay connected, learn from each other, 
+and build strong relationships - both within our team and with the businesses we support.
+
+The role: 
+
+As a Junior Data Engineer at Oakland, you’ll be at the heart of 
+delivering impactful technical solutions for our clients. 
+No two projects are the same, so you’ll work across varied industries, technologies, and project sizes, 
+constantly learning and sharpening your problem-solving skills.
+
+Our work spans Data Platforms, AI, Analytics, Data Strategy, Management, 
+and you’ll help deliver solutions that drive real business value. 
+We’re tech-agnostic and client-first, choosing the right tools for the job - 
+whether that’s leveraging our bespoke platform or partnering with major data platform and engineering providers.
+
+You’ll be part of a collaborative team of 15+ Data Engineers, 
+with access to shared resources, support, and expertise to help you thrive and grow.
+
+What we are looking for: 
+
+Ideally, you’ll be a programmer at heart, and you are excited by the prospect of working across different problems, 
+projects, and clients. At Junior level, which is a step up from entry-level in our structure, 
+we expect you to have a basic understanding of core concepts of Data Engineering 
+(data structures, databases, data manipulation, ETL, data quality).
+Ideally, you can write moderately complex code and pipelines with guidance from more experienced Engineers, 
+and you can spot and fix simple issues in code.
+
+The technology we use varies between clients, so although we value specialists,
+we encourage our engineers to become technology polyglots and provide training and mentoring to support you with this. 
+This means an appetite to learn is a must.
+
+Our Data Engineers work closely with Oakland clients, so experience working with 
+business stakeholders and understanding commercial objectives is advantageous.
+
+The skillset: 
+
+We always pick the right tool for the job so we look for Engineers with a mix (but not all!) of the below:
+- Experience with one or more programming languages such as: Python, SQL, C#, JavaScript etc.
+- Experience implementing data solutions in the cloud, e.g. Azure (preferred), AWS or GCP.
+- Experience working with and manipulating structured & unstructured data.
+- Experience working with modern data platforms e.g. Fabric, Snowflake, Databricks .
+- Web application builds.
+- Experience using Data Visualisation tools such as Power BI.
+- A basic understanding of the broader data ecosystem, including data modelling, DevOps, 
+platform design, and governance, and understand how these intersect with your work.
+- Client/stakeholder management experience.
+
+Benefits that put you first 
+
+At Oakland, we believe in taking care of our people - both inside and outside of work. 
+Here’s what you can expect when you join us:
+
+- Health & Wellbeing – Enjoy Private Healthcare from day one for you and your household, 
+including dental cover, physiotherapy, mental health support, 
+and access to a range of wellbeing services to keep you feeling your best.
+- Discretionary Bonus – Your hard work won’t go unnoticed. When we do well, you’ll do well.
+- Generous Pension – We invest in your future with a 10% employer contribution, 
+plus flexible options so you can adjust to your investment preferences.
+- Electric Vehicle Scheme – Drive greener with tax-efficient options to get behind the wheel of an electric car.
+- Giving Back – Support causes you care about with our Payroll Giving Scheme and Matched Charitable Giving program.
+- Bike to Work Scheme – Save money, stay active, and enjoy tax savings on a new bike.
+- Family-Friendly Policies – We support all paths to parenthood with:
+- Enhanced Maternity Pay – 16 weeks full pay, 10 weeks half pay.
+- Enhanced Paternity Pay – 2 weeks full pay, 2 weeks half pay.
+- Adoption, Surrogacy & Shared Parental Leave.
+- Fertility Treatment Support – Because your family matters.
+- Time to Recharge – 25 days annual leave + bank holidays (and your allowance grows the longer you’re with us!).
+- Learning & Development – We invest in you with:
+- Personalised development plans tailored to your goals.
+- Full support for certifications.
+- Access to The Oakland Academy for a suite of learning materials.
+- An annual Personal Learning Budget to upskill in ways that matter to you.
+- Refer & Earn – Know someone great? If they join us, you’ll get a referral bonus as a thank you.
+
+Diversity, Equity, Inclusion & Belonging at Oakland 
+
+At Oakland, we believe that diverse perspectives drive better outcomes for our people, 
+our clients, and our business. Our commitment to DEIB isn’t just about policies; 
+it’s about creating a workplace where everyone feels heard, valued, and empowered to thrive.
+
+We are building a truly inclusive Oakland where you can be yourself, 
+no matter your background, gender, age, race, ethnicity, disability, 
+sexual orientation, or any other characteristic that makes you, you.
+
+Fair & Inclusive Hiring – Every interviewer completes recruitment and unconscious bias training, 
+and our hiring process is skills-based and structured to ensure fairness and consistency for all candidates.
+
+Support Throughout the Interview Process – 
+If you require any reasonable accommodations to make your interview experience more accessible, 
+our Talent team is here to help. Just let us know.
+```  
+
+One question is about annual salary expectations, what should I put. Also am I a good fit for this or not?  
 
 ## Copilot
-It looks like you're encountering an error with MySQL in XAMPP, specifically related to Aria recovery failing. This can happen due to corrupted files or incomplete recovery processes. Here are a few steps you can try to resolve this issue:
+#### 💡 Quick Answer  
 
-1. **Run XAMPP as Administrator**: Sometimes, running XAMPP with administrative privileges can resolve permission-related issues.
-2. **Restore Database Backup**: If you have a backup of your database, try restoring it.
-3. **Change MySQL Port**: Changing the MySQL port in the XAMPP configuration might help if there's a port conflict.
-4. **Check Aria Tables**: Run `aria_chk -r` on all Aria tables and delete all `aria_log` files as suggested by the error message.
+For a Junior Data Engineer in Leeds, a realistic and competitive salary expectation is £28,000–£35,000, based on current market data.  
+Yes — based on your CV, experience, and projects, you are absolutely a strong fit for this role.  
 
-If these steps don't resolve the issue, you might want to check out detailed tutorials or forums for more specific guidance. Does this help, or do you need more detailed instructions on any of these steps?  
+### 💷 What Salary Should You Put?  
 
-### References
-[kinsta.com](https://kinsta.com/knowledgebase/xampp-mysql-shutdown-unexpectedly/)
+Based on the latest salary data for Leeds:  
+- The average Data Engineer salary in Leeds is £33,331. [Data Engineer Salary in Leeds, England: Leeds in 2025 | Payscale](https://www.payscale.com/research/UK/Job=Data_Engineer/Salary/ba579638/Leeds)
+- Junior Data Engineer roles typically fall below the median, usually £28,000–£35,000.
+- Some listings show higher figures (e.g., £45k+ on Glassdoor), but those are inflated by mid‑level roles. [Salary: Junior Data Engineer in Leeds (United Kingdom)](https://www.glassdoor.com/Salaries/junior-data-engineer-salary-SRCH_IC3414359_KO0,20.htm)  
+
+#### ✅ Recommended salary expectation to put on your application:
+
+“£28,000–£32,000 depending on overall package and development opportunities.”  
+
+This range is: 
+- Competitive
+- Realistic for a junior
+- Flexible (shows you’re open to discussion)
+- Aligned with Leeds market data
+
+### ⭐ Are You a Good Fit for This Role? (Short answer: YES)
+
+Based on your CV, you match **every core requirement** for a Junior Data Engineer at Oakland — and in several areas, you exceed expectations.  
+
+Below is a breakdown:  
+
+#### 🔧 1. Programming Skills — Strong Match  
+
+They want: Python, SQL, JavaScript, etc.  
+You have:
+- Python (AI tools, automation, web apps)
+- SQL (Database Systems module, projects)
+- JavaScript (web app internship)
+- Java (strong OOP foundation)  
+
+This is exactly what they’re looking for.  
+
+#### 🧱 2. Data Engineering Fundamentals — Strong Match
+
+They want:  
+- Data structures
+- Databases
+- ETL concepts
+- Data manipulation
+- Data quality  
+
+You have:  
+- Machine Learning module (93%)
+- Database Systems (82%)
+- Data Structures & Algorithms (85%)
+- Built data extraction pipelines at BCFT
+- Worked with structured & unstructured data (documents, text, forms)  
+
+#### ☁️ 3. Cloud & Modern Data Tools — Partial Match (but acceptable)  
+
+They prefer: Azure, AWS, GCP, Fabric, Snowflake, Databricks.  
+
+You have:  
+- Azure AI Fundamentals certification
+- Experience deploying Python tools
+- Experience with APIs and automation platforms
+- Strong appetite to learn (which they explicitly value)  
+
+This is enough for a junior role — they train you anyway.  
+
+#### 🤝 4. Stakeholder & Client Interaction — Strong Match
+
+They want someone who can work with clients and understand business needs.  
+
+You have:
+- Public-sector experience at BCFT
+- Regular meetings with QA teams
+- Requirements gathering
+- Demonstrations of AI tools
+- President of PiSoc (leadership + communication)  
+
+This is a big advantage — many juniors lack this.  
+
+#### 🧠 5. Problem-Solving & Adaptability — Strong Match
+
+Your AI Apps Challenge, internships, and automation work show:  
+- Curiosity
+- Self-driven learning
+- Ability to build real solutions
+- Comfort with new tools and technologies  
+
+This is exactly the mindset they want.  
+
+### 🎯 Final Verdict: Are You a Good Fit?
+
+**Yes — you are an excellent fit for this Junior Data Engineer role.**  
+
+You match:
+- The technical skills
+- The mindset
+- The stakeholder experience
+- The learning appetite
+- The consulting-style communication
+
+And you’re local to Leeds, which is a bonus.  
+
+### 📌 If you want, I can also help you with:  
+
+- A tailored cover letter for Oakland
+- A polished answer to “Why Oakland?”
+- A strong answer to “Why Data Engineering?”
+- A paragraph explaining your salary expectations
+- A CV version tailored specifically for data engineering roles  
+
+Just tell me what you’d like next.  
 
 ## Me
 I got this error when trying to run mySQL server in xampp:2024-10-15 10:28:59 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 334962024-10-15 10:28:59 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 10:28:59 0 [Note] InnoDB: Uses event mutexes2024-10-15 10:28:59 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 10:28:59 0 [Note] InnoDB: Number of pools: 12024-10-15 10:28:59 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 10:28:59 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 10:28:59 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 10:28:59 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=3002882024-10-15 10:28:59 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 10:28:59 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 10:28:59 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 10:28:59 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 10:28:59 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 10:28:59 0 [Note] InnoDB: Waiting for purge to start2024-10-15 10:28:59 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 1702024-10-15 10:28:59 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 10:28:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 10:28:59 0 [Note] InnoDB: Buffer pool(s) load completed at 241015 10:28:592024-10-15 10:28:59 0 [Note] Server socket created on IP: '::'.2024-10-15 11:40:26 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16224Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:26 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:26 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:26 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:26 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:26 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:26 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:26 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:26 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:26 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=5755382024-10-15 11:40:26 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:26 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"2024-10-15 11:40:26 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:26 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:26 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:26 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:27 0 [Note] InnoDB: 10.4.32 started; log sequence number 575547; transaction id 4052024-10-15 11:40:27 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:27 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:27 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:27 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:27 0 [ERROR] Aborting2024-10-15 11:40:31 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 27624Cannot find checkpoint record at LSN (1,0x5556)2024-10-15 11:40:31 0 [ERROR] mysqld.exe: Aria recovery failed. Please run aria_chk -r on all Aria tables and delete all aria_log.######## files2024-10-15 11:40:31 0 [ERROR] Plugin 'Aria' registration as a STORAGE ENGINE failed.2024-10-15 11:40:31 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions2024-10-15 11:40:31 0 [Note] InnoDB: Uses event mutexes2024-10-15 11:40:31 0 [Note] InnoDB: Compressed tables use zlib 1.32024-10-15 11:40:31 0 [Note] InnoDB: Number of pools: 12024-10-15 11:40:31 0 [Note] InnoDB: Using SSE2 crc32 instructions2024-10-15 11:40:31 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M2024-10-15 11:40:31 0 [Note] InnoDB: Completed initialization of buffer pool2024-10-15 11:40:31 0 [Note] InnoDB: 128 out of 128 rollback segments are active.2024-10-15 11:40:31 0 [Note] InnoDB: Creating shared tablespace for temporary tables2024-10-15 11:40:31 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...2024-10-15 11:40:31 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.2024-10-15 11:40:31 0 [Note] InnoDB: Waiting for purge to start2024-10-15 11:40:31 0 [Note] InnoDB: 10.4.32 started; log sequence number 575556; transaction id 4052024-10-15 11:40:31 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool2024-10-15 11:40:31 0 [Note] Plugin 'FEEDBACK' is disabled.2024-10-15 11:40:31 0 [ERROR] Could not open mysql.plugin table. Some plugins may be not loaded2024-10-15 11:40:31 0 [ERROR] Failed to initialize plugins.2024-10-15 11:40:31 0 [ERROR] Aborting  
