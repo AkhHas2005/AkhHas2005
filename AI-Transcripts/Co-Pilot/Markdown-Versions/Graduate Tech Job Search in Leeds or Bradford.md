@@ -1466,4 +1466,615 @@ You can paste this directly into the application.
 
 If you want, I can also help you refine the rest of your Bank of England application so everything feels consistent and compelling.  
 
+## Me
+Ok so it isn't entirely factual. The machine-learning automation project was quite a while before I became president of PiSoc and so these didn't clash, what can I say instead?  
+
+## Copilot
+You’ve got plenty of *fully factual* scenarios where you genuinely handled a heavy workload with tight deadlines — without needing to overlap the ML project and PiSoc presidency. The cleanest and strongest example is when you were balancing:  
+- your **BCFT automation work**,
+- your **university assignments**, and
+- your **AI Apps Challenge 2025** (which required consistent delivery and deadlines you set for yourself).  
+
+Those *did overlap*, and they give you a credible, high‑pressure scenario.  
+Here’s a polished, accurate answer you can use:  
+
+### Revised 300‑word Answer (≈240 words, fully factual)  
+
+*A strong example of managing a busy workload with short deadlines was during my time at Bradford Children and Families Trust (BCFT), when I was working part‑time as an IT Automation Officer alongside my university studies and progressing through my AI Apps Challenge 2025. During this period, I was responsible for maintaining and improving Power Automate workflows for different teams, analysing business processes, and delivering automation updates within short turnaround times. At the same time, I had academic deadlines approaching and had committed to releasing regular progress on my AI Apps Challenge projects.*  
+
+*To manage these competing demands, I broke each responsibility into smaller tasks and prioritised based on urgency, impact, and dependencies. For BCFT, anything that affected operational teams or required sign‑off from managers took priority, so I scheduled those tasks first and allocated focused blocks of time to ensure quality. I also communicated proactively with staff to clarify requirements early, which helped avoid delays or rework.*  
+
+*For university work, I planned ahead by mapping assignment deadlines and spreading the workload across the week so that I wasn’t relying on last‑minute effort. For the AI Apps Challenge, I set realistic internal milestones and used quieter periods to make progress, ensuring I stayed consistent without compromising my academic or professional responsibilities.*  
+
+*By structuring my workload, planning ahead, and maintaining clear communication, I was able to meet all deadlines and deliver high‑quality work across each area. This experience strengthened my ability to stay organised under pressure, prioritise effectively, and manage multiple commitments — skills I continue to apply in both academic and professional settings.*  
+
+If you want, I can also help you craft the remaining Bank of England answers so your whole application feels consistent and strong.  
+  
+## Me
+[Now Jan 24]  
+Do you think this job is a good fit for me and why?  
+
+### Job Description  
+
+```
+We believe in better. And we make it happen.
+
+Better content. Better products. And better careers.
+
+Working in Tech, Product or Data at Sky is about building the 
+next and the new. From broadband to broadcast, streaming to mobile, 
+SkyQ to Sky Glass, we never stand still. We optimise and innovate.
+
+We turn big ideas into the products, content and services millions of people love.
+
+And we do it all right here at Sky.
+
+We are looking to add to a team of passionate individuals who build 
+and support the major web products of our Sky brand. 
+You will be joining a friendly, established group of creative people, 
+always looking to elevate and modernise the applications which 
+millions of people rely on every day for information and entertainment.
+
+What you’ll do
+- Design and build well-crafted, resilient applications that are 
+continuously tested and remain highly performant at scale and secure in production.
+- Work as part of a cross-functional Agile team, taking ownership of your work, 
+whilst also collaborating through pair programming and mentoring developers.
+- Contribute to the team’s technical direction and help enhance 
+its tools, workflows and engineering practices.
+- Ensure all code written has appropriate and relevant test coverage 
+and partake in code reviews within your squad and across the department.
+- Work with stakeholders to elicit requirements, break down work into smaller 
+items and ensure there is enough information available to progress with development
+- Champion high engineering standards and bring a mindset of 
+continuous improvement and innovation to what you build.
+- Bring a passion for automation and simplifying processes to optimise feature delivery
+- Take an active role in key team activities such as planning, estimation and refinement.
+- Embrace working with a broad and evolving technology stack, 
+including (but not limited to) TypeScript, JavaScript, Next.JS, NodeJS, 
+PHP, React, Circle CI, Octopus Deploy, Docker and Kubernetes.
+
+What you’ll bring
+- Solid commercial experience and demonstrable understanding of JavaScript/Typescript, 
+PHP, with experience in applying OOP paradigms in building containerised scalable applications
+- Experience working with the Symfony framework would be beneficial.
+- Solid understanding of React and modern frontend development practices.
+- Testing framework experience, i.e. Playwright and experience 
+of testing methodologies, including unit-testing.
+- Strong understanding of web architecture, including performance, 
+scalability, security, and resilience, with experience optimising web applications.
+- Experience with cloud platforms such as AWS or Google Cloud. 
+For example, experience with Terraform or CDK
+- Experience with CI/CD tools (e.g. CircleCI, Octopus Deploy), 
+orchestration and containerisation technologies (Kubernetes, Docker),
+- CDN/edge platforms such as Akamai would be beneficial.
+- Comfortable working within Agile methodologies (Scrum, Lean, Kanban), 
+with a collaborative mindset, ability to work independently and take initiative.
+- Strong communication skills, the ability to explain and challenge ideas 
+and enthusiasm for innovation, to push for new improvements across the 
+code base and influence/learn from a community of engineers
+
+How you’ll work
+At Sky, we want to be a community that thrives by being together. 
+Flexible working remains a key part of that. We want our people to have the 
+best of both worlds – time working at home, as well as time in the office.
+
+The hybrid working expectations for this role are 2 days in the office per week. 
+The required office base for this role is Leeds Whitehall building.
+
+Where you’ll work
+Our spacious tech hub is under a mile away from Leeds train station. 
+There’s plenty of parking in the surrounding streets and at the nearby CitiPark. 
+You can also blow off steam over a game of pool or table tennis, and stay fit at our subsidised gym.
+
+Inclusion
+We’re an equal opportunity employer and value diversity at our company. 
+We don’t discriminate on the basis of race, religion, colour, national origin, 
+sex, gender, gender expression, sexual orientation, age, marital status, 
+veteran status, or disability status. We’re a Disability Confident Accredited Employer, 
+and welcome and encourage applications from all candidates. We’ll look to ensure a fair and 
+consistent experience for all and will make reasonable adjustments to support you where appropriate. 
+Please flag any adjustments you need to your recruiter as early as you can.
+
+Top Tips:
+To find out more about the team and opportunity, and to support you in the application process, 
+we encourage reaching out to the Hiring Manager for a conversation about the role before applying.
+Preparation is key - make sure to review the interview details 
+provided by the recruiter and prepare accordingly to give yourself the best chance for success
+Don’t forget to set up job alerts on Careers at Sky to be the first to hear when new roles open.
+Explore Sky Learn for a range of online courses, learning and toolkits to 
+support you in your career development and build future skills.
+```  
+
+## Copilot
+Yes — this Sky role is a **very strong fit** for you, Hasan. Here’s why, broken down by what they’re looking for and what you bring:  
+
+### ✅ 1. Full-Stack Web Development Experience  
+**They want**: JavaScript/TypeScript, PHP, React, Node.js, OOP, scalable apps  
+**You have**:
+- Built full-stack web apps using **JavaScript, HTML/CSS, and Python**
+- Delivered a **custom web app** during your internship at Style My Group
+- Strong **OOP foundation** from Java and Python projects
+- Built **modular, scalable systems** in your AI Apps Challenge
+- Experience with **frontend frameworks** and UI/UX design through PiSoc and personal projects  
+
+Even if you haven’t used PHP or Symfony directly, your experience with multiple languages and frameworks shows you can pick them up quickly — which they explicitly value.  
+
+### ✅ 2. Automation & CI/CD Mindset  
+**They want**: Passion for automation, CI/CD tools, containerisation (Docker, Kubernetes)  
+**You have**:
+- Delivered **Power Automate workflows** at BCFT
+- Built **automated ML pipelines** in Python
+- Familiar with **Git**, testing, and deployment workflows
+- Strong interest in **DevOps-style thinking** (you’ve mentioned this in past projects)  
+
+You’ve already worked in environments where automation improves delivery — that’s exactly the mindset they want.  
+
+### ✅ 3. Testing & Quality Focus  
+**They want**: Testing frameworks (e.g. Playwright), unit testing, test coverage  
+**You have**:
+- Written **unit tests** for Python and Java apps
+- Validated ML models using structured test cases
+- Built tools with **error handling, logging, and validation** logic
+- Experience with **functional testing** in automation workflows  
+
+You’ve shown a clear understanding of testing principles, even if you haven’t used Playwright specifically.  
+
+### ✅ 4. Agile, Collaborative, Stakeholder-Facing  
+**They want**: Agile experience, collaboration, communication  
+**You have**:
+- Worked in **Agile-style teams** at BCFT and university
+- Led PiSoc — planning events, managing teams, and working with external partners
+- Delivered demos and gathered requirements from **non-technical stakeholders**
+- Strong written and verbal communication (e.g. your Python tutorials channel)  
+
+You’re already used to working cross-functionally and communicating clearly — a big plus.  
+
+### ✅ 5. Location & Hybrid Working  
+**They want**: 2 days/week in Leeds  
+**You’re based in Shipley**, a short commute away — ideal  
+
+### ✅ 6. Growth Potential  
+This role is perfect for someone with:
+- A solid foundation
+- Real-world experience
+- A hunger to learn and grow in a high-impact environment  
+
+That’s you to a T.  
+
+### 🎯 Final Verdict:  
+**You’re a great fit.**  
+You bring the right mix of technical skills, real-world experience, and growth mindset — and you’re local, adaptable, and already thinking like a full-stack engineer.  
+
+If you’d like, I can help you:  
+- Write a tailored cover letter for this role
+- Prepare answers for Sky’s application questions
+- Polish your CV to highlight the most relevant experience   
+
+Just say the word.  
+
+## Me
+How can I prepare for this based on the email and attached doc [Uploaded Document Expired]?  
+
+```
+Dear Hasan Akhtar,
+
+I hope you are well.
+
+Thank you for applying to the Technology Engineering Graduate – York role at Hiscox. 
+After reviewing your CV, we’re delighted to invite you to the next stage, 
+which is a short, pre-recorded video interview, congratulations!
+
+The purpose of this interview is to gain an insight into your eligibility and 
+motivations for the company and the role. I recommend thorough research on the company 
+beforehand and why you would like to be considered for this role.
+
+Here is a great place to start: https://www.hiscox.co.uk/
+Link to opportunities: https://employers.sanctuarygraduates.co.uk/hiscoxearlycareers25-26/
+
+I have attached a PDF version of the job description for your reference. 
+You will conduct your video interview via our online platform called Jobma 
+and will receive a separate email from 'Sanctuary Graduates" inviting you to complete your video interview. 
+Please do check your junk/spam folder, as it can often end up there. 
+If you are struggling to find the invite, please search the following email 
+address in your inbox before reaching out: webmaster@jobma.com
+
+Deadline: You have FOUR days to complete your video interview submission. 
+If you require an extension for any reason, please let me know via email and we can discuss the extension.
+
+We know people don’t always enjoy completing video interviews so make sure you have a 
+go with a practice interview to aid your preparation (we won’t be able to see your responses).
+
+Practice Questions: Before completing the interview, it is worth thinking about your motivations 
+for working at Hiscox, how your skillset is best suited to this graduate role, 
+and any current challenges Hiscox and this department faces.
+
+If you would like to request that we consider any special adjustments, it’s important to let us 
+know BEFORE you start your video interview. Please respond to this email with the subject 
+line ‘Video Interview request for adjustments’ and we’ll be happy to discuss your needs, 
+please note in order to grant reasonable adjustments, please ensure to provide suitable 
+supporting documentation so that we can support you best and rest assured that this 
+will in no way impact your application.
+
+If you have any other queries, do not receive an email invite to Jobma within 
+24 hours or if you’re facing any issues at all then please let us know.
+
+Please note: You must have FULL right to work in the UK for this particular role.
+
+We look forward to receiving your responses, best of luck!
+
+Kind regards,
+
+Simran
+```  
+
+## Copilot
+You’ve got everything you need to absolutely nail this video interview — and the good news is that Hiscox has basically told you *exactly* what they’re assessing. The trick now is to prepare in a structured, strategic way so your answers feel confident, relevant, and tailored to the role.  
+
+Below is a clear preparation plan based on:  
+- the email
+- the attached job description
+- your real experience (BCFT, internships, AI Apps Challenge, PiSoc, etc.)
+- what Hiscox typically looks for in grads
+
+I’ll break it into **what to research, what questions to expect**, and **how to structure your answers**.  
+
+### ⭐ 1. What to Research (so your answers sound informed and intentional)  
+
+#### A. Hiscox as a company  
+
+Focus on:
+- They’re a **global insurer** known for specialist insurance
+- They value **integrity, professionalism, and doing the right** thing
+- They have a strong **technology transformation** agenda
+- They emphasise **inclusion, learning, and early careers** development
+- They’re known for being **ethical, people‑focused, and long‑term** thinking  
+
+You don’t need deep insurance knowledge — just enough to show you’ve looked into them.  
+
+#### B. The Graduate Programme  
+
+From the job description:  
+
+You rotate through:  
+- **Data Engineering**
+- **DevOps Engineering**
+- **Software Development**  
+
+They want someone who:  
+- is curious
+- learns fast
+- enjoys problem‑solving
+- communicates well
+- is collaborative
+- has a growth mindset  
+
+This aligns extremely well with your background.  
+
+#### C. Challenges Hiscox faces  
+
+You don’t need industry-level detail — just broad awareness:  
+
+Examples you can mention:
+- Increasing need for **data-driven decision making**
+- Modernising legacy systems
+- Improving **automation and DevOps maturity**
+- Ensuring **data quality** for underwriting and risk modelling
+- Cybersecurity and cloud transformation
+- Scaling technology across global teams  
+
+These are safe, relevant, and show awareness.  
+
+### ⭐ 2. What Questions You Should Expect  
+
+Based on the email, expect 3–5 short questions such as:  
+
+1. Why Hiscox?
+2. Why this Technology Engineering Graduate programme?
+3. What interests you about Data Engineering / DevOps / Software Development?
+4. What skills or experiences make you a good fit?
+5. Describe a technical project you’re proud of.
+6. Describe a time you solved a problem or learned something quickly.
+7. What challenges do you think Hiscox or the insurance industry faces?
+8. How do you work in a team?
+9. How do you handle learning new technologies?  
+
+These are the exact themes they hinted at.
+
+### ⭐ 3. How to Structure Your Answers (so they sound polished)  
+
+Use this simple structure for every answer:  
+
+#### 1. Start with a clear point  
+
+(“I’m excited about Hiscox because…”)  
+
+#### 2. Add a specific reason  
+
+(“Hiscox stands out to me because of its reputation for ethical leadership and its investment in early careers talent.”)  
+
+#### 3. Link it to *you*  
+
+(“This aligns with my experience at BCFT where I delivered automation solutions in a public‑sector environment and learned the importance of integrity and trust.”)  
+
+#### 4. End with forward-looking value  
+
+(“I’m motivated to bring my technical skills and curiosity into a structured programme where I can grow across data, DevOps, and software engineering.”)  
+
+This keeps your answers concise, confident, and relevant.  
+
+### ⭐ 4. How YOU Should Position Yourself (based on your CV)  
+
+You are a strong match because you have:  
+
+#### ✔ Data Engineering exposure
+- ML models
+- Data extraction
+- SQL
+- Data pipelines
+- Working with structured/unstructured data  
+
+#### ✔ DevOps mindset
+- Automation
+- CI-style thinking
+- Git
+- Workflow optimisation
+- Power Automate experience  
+
+#### ✔ Software Development experience
+- Python
+- Java
+- JavaScript
+- Web apps
+- OOP
+- Testing  
+
+#### ✔ Stakeholder-facing experience
+- BCFT
+- PiSoc leadership
+- Demos, requirements gathering  
+
+#### ✔ Curiosity + self-driven learning
+- AI Apps Challenge
+- Tutorials channel
+- Internships  
+
+This is exactly what they want in a rotational engineering grad.  
+
+### ⭐ 5. What You Should Prepare *Word-for-Word* Before Recording  
+
+I can help you write these if you want, but here’s what you need ready:  
+
+#### A. A 60–90 second “Why Hiscox?” answer   
+
+Mention:
+- ethical reputation
+- global presence
+- early careers support
+- rotations
+- learning culture  
+
+#### B. A 60–90 second “Why this programme?” answer  
+
+Mention:
+- interest in data, DevOps, software
+- love of learning
+- desire for breadth before specialising
+- your technical foundation  
+
+#### C. A 60–90 second “What skills do you bring?” answer  
+
+Mention:
+- Python, SQL, Java, JavaScript
+- automation
+- ML
+- data pipelines
+- stakeholder communication
+- problem-solving  
+
+#### D. A 60–90 second “Technical project you’re proud of” answer  
+
+Use either:
+- your ML document extraction tool
+- one of your AI Apps Challenge projects
+- your web app internship project  
+
+#### E. A 60–90 second “Challenges Hiscox faces” answer  
+
+Mention:
+- data quality
+- cloud transformation
+- automation
+- cybersecurity
+- scaling systems  
+
+
+### ⭐ 6. Practical Tips for the Video Interview  
+- Use a **neutral background**
+- Look into the camera, not the screen
+- Keep answers structured and calm
+- Smile briefly at the start and end
+- Don’t read from a script — use bullet points
+- Keep answers **60–90 seconds**
+- If you stumble, pause and restart the sentence  
+
+If you want, I can now help you:  
+
+✔ Write your full “Why Hiscox?” answer  
+✔ Write your “Why this programme?” answer  
+✔ Write your “What skills do you bring?” answer  
+✔ Write your “Technical project” answer  
+✔ Write your “Challenges Hiscox faces” answer  
+
+Just tell me which one you want to start with.  
+
+## Me
+[Now Feb 4]  
+Now I have to apply via email for this job, what's an email I can write (as a cover letter) and attaching my CV based on this?  
+
+```
+Moore Insight is a professional services firm and forms part of the wider Moore Global international 
+network of audit and advisory firms known as Moore who operate in over 100 countries. 
+Our vision at Moore Insight is to be globally recognised experts in the digital change 
+and transformation of organisations, ensuring the highest standards of quality, integrity, innovation, and collaboration.
+Our diverse clients include organisations across Central and Local Government, 
+Private Sector, Charities and Not-for-Profit organisations.
+
+Moore Insight helps clients review, support, optimise, or replace their 
+finance and ERP (Enterprise Resource Planning) systems. We offer value through the 
+innovative projects we deliver and the technical support we provide to our clients 
+throughout their digital transformation journeys. We are a growing company at the 
+forefront of digital transformation and business change in the UK with a focus on tech for good and social value.
+
+At Moore Insight, our values of Quality Excellence, People Centred, Sustainability Focused, 
+Unwavering Trust and Bold Entrepreneurship are embedded in our organisation and guide us 
+in our interactions with each other and our clients. We want to be the best we can be, 
+both individually and as a team, and we want to provide excellent client service 
+and delivery, above and beyond expectations.
+
+We are dedicated to driving positive change by delivering innovative 
+solutions that benefit both society and the environment. Our commitment extends to reducing our 
+environmental footprint through sustainable practices and fostering an inclusive, 
+ethical work culture where employees are empowered to make a meaningful impact.
+
+We provide the full end-to-end change support for our clients whether they want to 
+improve their technology solutions and the processes behind them, upgrade to cloud solutions, 
+or change from one software provider to another. At every stage of the journey, we are there for them. 
+This might include gathering requirements, evaluating, and selecting the right software partner, 
+designing processes or Chart of Accounts, implementing new systems, supporting culture change, 
+integrating with other technology systems, or providing on-going technical ERP support.
+
+We are based in the beautiful city of Sheffield, South Yorkshire.
+
+Summary of Role
+
+Moore Insight has an open and supportive culture, where you will be given responsibility, 
+and encouraged and trusted to take ownership of your work and learning opportunities, 
+whilst being provided with the support you need to develop your skills. 
+You will be encouraged to innovate and find solutions for problems.
+
+We push the boundaries and the team works collaboratively to make use of new 
+leading-edge technology – an approach they share with their clients. Flexibility, drive, 
+enthusiasm, and the desire to learn are key for our business as you will have the 
+opportunity to get involved and develop your skillset with exposure to all areas of the company.
+
+Day-to-day, you’ll work as part of our growing consulting delivery team, learning and 
+practicing a wide variety of consultancy skills. As a small firm, this means you’ll 
+be able to get stuck into client project work straight away and be fully supported and guided by our team.
+
+Our intention is to train you as a Consultant of the future, focusing on your:
+    - Client meeting and workshop management skills
+    - Presentation skills
+    - Report writing and analysis
+
+You will be a forward-thinking, diligent, conscientious and solutions-orientated 
+individual with a love of data, either through automation, computer programming and coding, 
+financial analysis and reporting. A general interest in finance technology and systems development is also useful.
+
+Responsibilities
+The key responsibilities of the role will include those outlined below.
+
+Typical client-facing activities might include:
+- Working as part of a project team implementing solutions for clients, 
+usually as part of a wider work package. This work may include:
+    - Designing the structure of future business records
+    - Financial data and project analysis
+    - Considering the implications of key finance system settings
+    - Testing finance systems operate correctly – planning tests, executing tests, documenting results
+    - Creating new systems reports using state of the art technology, such as MS Power Platform
+    - Building links to other systems – extracting data, transforming data, 
+      translating codes, loading to new system and reconciling to source
+    - Applying these linking techniques to move data from the old legacy system to the new system
+    - Providing Business Central helpdesk support on an ad hoc basis to our 
+      clients in line with SLA's to ensure a swift resolution
+    - Building and delivering training material, personally, creating videos, 
+      delivering webinars and workshops in time
+    - You may be asked to study to become certified in a specific finance system depending 
+      on our client projects – as an example, this could be Microsoft Dynamics 365 
+      Business Central Functional Consultant Associate (MB-800 certificate), X-Ledger, OneAdvanced, SAP training
+    - You may have some experience of AL programming in Dynamics 365 Business Central
+    - Understanding or experience of other programming languages like C#, Python, 
+      SQL stored procedures and DAX for Power BI
+    - Have knowledge or experience with development of the power platform, e.g. PowerApps, Power Automate
+    - You will also be expected to contribute to business development by assisting
+      our Bid and Proposal team on commercial activities as requested
+
+Skills & Experience
+- Qualifications
+    - Graduate of Technology, Science, Finance, Engineering, Maths related degrees would be preferred
+- Technical Skills
+    - Understanding of Microsoft Office 365 ecosystem
+    - Process automation using Microsoft Power Automate
+    - Report/Dashboard developing using Power BI
+    - Data Analytics
+    - Hardware/software support to others
+    - User training
+    - Systems administration of a Software-as-a-Service (SaaS) solution
+    
+Learning & Development at Moore Insight
+We are a training organisation. We will support you in your learning journey with a 
+tailored and bespoke learning and development programme. We want to support new 
+graduates obtain professional business qualifications in areas such as 
+accountancy (CIMA Apprenticeship), Project Management, Data and Information 
+Technology combined with professional Consultancy Skills accredited by the 
+Chartered Institute of Management. We incorporate this supported study into your 
+objectives and work programme to help you achieve your longer-term career goals.
+
+In addition you will also be trained on a wide variety of softer consulting skills 
+though our monthly “Essential Skills” training schedule and Moore Ambition (Future Leaders Programme) 
+to ensure your success and ongoing development.
+
+You will also have weekly 1-2-1s with your Line Manager and Quarterly Appraisal reviews and 
+support and coaching from the wider Consulting team that will assist you with your development journey.  
+```  
+
+## Copilot
+Here’s a polished, professional email you can send as your application — tailored specifically to Moore Insight’s culture, values, and the role. It positions your experience accurately, highlights your strengths, and shows clear motivation.  
+
+You can copy/paste this directly and attach your CV.  
+
+### Subject: *Application for Graduate Consultant Role – Hasan Akhtar*  
+
+```
+Dear Hiring Team,
+
+I hope you are well.
+
+I am writing to apply for the Graduate Consultant position at Moore Insight. 
+I am currently in my final year of a BSc Computer Science degree at the University of Bradford, 
+on track to graduate with First Class Honours in July 2026. 
+After reviewing the role and learning more about Moore Insight’s work in digital transformation, 
+ERP modernisation, and data‑driven change, I am excited about the opportunity to contribute to your consulting team.
+
+My experience as an IT Automation Officer at Bradford Children and Families Trust 
+has given me hands‑on exposure to public‑sector digital transformation, where I delivered automation solutions, 
+analysed business processes, and supported teams in improving operational efficiency. 
+This role strengthened my skills in Python, SQL, data manipulation, and Microsoft Power Automate, 
+while also developing my ability to communicate with non‑technical stakeholders 
+and document processes clearly — all of which align closely with the responsibilities of this role.
+
+Alongside this, I have completed internships in web development and built multiple technical projects, 
+including a year‑long AI Apps Challenge where I developed twelve AI‑powered applications. 
+These experiences have strengthened my analytical thinking, problem‑solving ability, and 
+adaptability across different technologies. I am particularly drawn to Moore Insight’s 
+commitment to quality, people‑centred consulting, and its focus on tech for good and social value. 
+The opportunity to work across ERP implementations, data migration, testing, reporting, 
+and process design is exactly the kind of varied, hands‑on environment I am looking for.
+
+I am enthusiastic about the chance to grow as a consultant, develop both technical and 
+professional skills, and contribute to impactful transformation projects. 
+I have attached my CV for your consideration and would welcome the opportunity to discuss my application further.
+
+Thank you for your time, and I look forward to hearing from you.
+
+Kind regards,
+Hasan Akhtar
+Shipley, West Yorkshire
+Email: akhtarhasan2005@gmail.com
+Phone: 07359 054 199
+LinkedIn: linkedin.com/in/akhtar-hasan-7959b8254
+```  
+
+If you want, I can also help you prepare answers for interview questions, tailor your CV specifically for this role, or write a shorter/more formal version of the email.  
+
 *End of this Conversation*
